@@ -4,28 +4,28 @@
 class ZuulMcp < Formula
   desc "MCP server for interacting with Zuul CI"
   homepage "https://github.com/clappingmonkey/zuul-mcp"
-  version "1.0.1"
+  version "1.0.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/clappingmonkey/zuul-mcp/releases/download/v1.0.1/zuul-mcp-darwin-arm64"
-      sha256 "6d155ea5f8c4cdbf936f4f34a4d2331ae6dc6750208151096ece93935ac61b17"
+      url "https://github.com/clappingmonkey/zuul-mcp/releases/download/v1.0.2/zuul-mcp-darwin-arm64"
+      sha256 "f8c91701488606b3b7c4bac4277c1588d249932a6117e95bae5d2d6115ac0b88"
     end
     on_intel do
-      url "https://github.com/clappingmonkey/zuul-mcp/releases/download/v1.0.1/zuul-mcp-darwin-amd64"
-      sha256 "30b1f3533c11307cd6a7770d970952dafe878c6471fe98080fb61fdcff0f18c3"
+      url "https://github.com/clappingmonkey/zuul-mcp/releases/download/v1.0.2/zuul-mcp-darwin-amd64"
+      sha256 "cebb56100b31aba0a7f99ab16d66aa1df39418c2d0804d0b2269e80e749918bf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/clappingmonkey/zuul-mcp/releases/download/v1.0.1/zuul-mcp-linux-arm64"
-      sha256 "0faf5a40320dde7bd4bb6e9f7144c3a04df0c0aed1dfc6c6aea80ec882ec55c7"
+      url "https://github.com/clappingmonkey/zuul-mcp/releases/download/v1.0.2/zuul-mcp-linux-arm64"
+      sha256 "7afdd5a170a7d5363aa17e12412692a0e88c9575b9018992a2d4a2ccf49ae684"
     end
     on_intel do
-      url "https://github.com/clappingmonkey/zuul-mcp/releases/download/v1.0.1/zuul-mcp-linux-amd64"
-      sha256 "da8a15903e78a91f2840dc5cc7cd01cde67d7cbaafad1c5007b5f8da36153804"
+      url "https://github.com/clappingmonkey/zuul-mcp/releases/download/v1.0.2/zuul-mcp-linux-amd64"
+      sha256 "6c8dbe8af7bd2457281f6001024653df313229524692d826b342e7721d446d52"
     end
   end
 
